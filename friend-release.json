@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.2/webby-buying-radar-friend-v2.0.2.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.3/webby-buying-radar-friend-v2.0.3.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-18T08:32:20+00:00",
-  "release_notes": "tune: v2.0.2 dogfood precision patch (brand morpheme guard, Britpop Oasis LP filter, kids/30d stale filter)",
+  "published_at": "2026-12-18T09:06:53+00:00",
+  "release_notes": "tune: v2.0.3 require 1994+ Britpop Oasis signals on Oasis LP search",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "a4d67d4e0526fb9dfccc9f37829564e735ffa696051ac5a6a4c9abda9ab6ee5e",
-  "size_bytes": 112318,
-  "source_fingerprint": "c4570afb03f29566412f122086387ee517cfa2fa95673b34f57860506aa72ecb",
-  "version": "2.0.2"
+  "sha256": "75a916eca1bc085aee21332b3ef591068166710efa7956efe7c1b21552a252ee",
+  "size_bytes": 112552,
+  "source_fingerprint": "2f20616dce872fb0d203932d631abf9461db126f8187668122606d8f7b1ee4ca",
+  "version": "2.0.3"
 }
