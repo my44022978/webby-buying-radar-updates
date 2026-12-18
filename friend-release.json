@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.1/webby-buying-radar-friend-v2.0.1.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.2/webby-buying-radar-friend-v2.0.2.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-18T08:06:50+00:00",
-  "release_notes": "fix: self-heal missing macOS widget files when upgrading in-place from v0.4.x",
+  "published_at": "2026-12-18T08:32:20+00:00",
+  "release_notes": "tune: v2.0.2 dogfood precision patch (brand morpheme guard, Britpop Oasis LP filter, kids/30d stale filter)",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "410400fdbeccf64e625ced0a64cae13ffbcbc6dd036f87552e6b3e954cd38747",
-  "size_bytes": 110597,
-  "source_fingerprint": "5c7c921009c08051a4595a5d5d98eb6c8716439a9e4913fccc9bb1cc70119110",
-  "version": "2.0.1"
+  "sha256": "a4d67d4e0526fb9dfccc9f37829564e735ffa696051ac5a6a4c9abda9ab6ee5e",
+  "size_bytes": 112318,
+  "source_fingerprint": "c4570afb03f29566412f122086387ee517cfa2fa95673b34f57860506aa72ecb",
+  "version": "2.0.2"
 }
