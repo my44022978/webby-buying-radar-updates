@@ -1,0 +1,12 @@
+{
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v0.3.0/webby-buying-radar-friend-v0.3.0.zip",
+  "channel": "friend-release",
+  "product": "webby-buying-radar",
+  "published_at": "2026-12-18T06:00:31+00:00",
+  "release_notes": "v0.3.0 끌올판별·중복통합·사이즈필터·무토큰 자동업데이트 적용",
+  "repository": "my44022978/webby-buying-radar-updates",
+  "schema_version": "webby.buying-radar-update-manifest.v1",
+  "sha256": "7243f2033d1a1b8af21b4094f90981be57cf7a9098de13992f8cfba6928aed11",
+  "size_bytes": 68387,
+  "version": "0.3.0"
+}
