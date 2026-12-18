@@ -2,11 +2,11 @@
   "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v0.4.0/webby-buying-radar-friend-v0.4.0.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-18T06:12:59+00:00",
+  "published_at": "2026-12-18T06:14:34+00:00",
   "release_notes": "feat: v0.4.0 fix macOS python.org SSL CA bundle, add instant Chrome Web UI, and install automatic friend-release pre-push hook",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "2f2efbd7f496b61f41c6fa43ef84fb5881897dc89a5ec632c0fab36f1e8288a9",
+  "sha256": "09b9610af3b3a9e5a7797ea286ea4f19d0cfa9c47371cc9f066ddc885ffde1a2",
   "size_bytes": 75697,
   "source_fingerprint": "b2a761be15a54ba4a9928aea027ec8784ceb40825db2f1003f52f3ecd70e82e2",
   "version": "0.4.0"
