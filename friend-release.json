@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.0/webby-buying-radar-friend-v2.0.0.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.1/webby-buying-radar-friend-v2.0.1.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-18T08:00:30+00:00",
-  "release_notes": "feat: v2.0.0 Vintage Index Portal, 5-platform Daangn+Oracle unified search, and native macOS widget",
+  "published_at": "2026-12-18T08:06:50+00:00",
+  "release_notes": "fix: self-heal missing macOS widget files when upgrading in-place from v0.4.x",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "94e05fe8cb98c2abb162b839a58988a7f3e6baa3d5bba77c836a78c4757bed4f",
-  "size_bytes": 110405,
-  "source_fingerprint": "f88da78225922f50500b2a09ecf884e2849bc9b3fe6504bd0de04fe937687c98",
-  "version": "2.0.0"
+  "sha256": "410400fdbeccf64e625ced0a64cae13ffbcbc6dd036f87552e6b3e954cd38747",
+  "size_bytes": 110597,
+  "source_fingerprint": "5c7c921009c08051a4595a5d5d98eb6c8716439a9e4913fccc9bb1cc70119110",
+  "version": "2.0.1"
 }
