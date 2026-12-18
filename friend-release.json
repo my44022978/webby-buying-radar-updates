@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v0.4.1/webby-buying-radar-friend-v0.4.1.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.0/webby-buying-radar-friend-v2.0.0.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-18T06:16:08+00:00",
-  "release_notes": "fix: v0.4.1 serve friend-release.json via GitHub Releases latest asset for zero CDN cache lag",
+  "published_at": "2026-12-18T08:00:30+00:00",
+  "release_notes": "feat: v2.0.0 Vintage Index Portal, 5-platform Daangn+Oracle unified search, and native macOS widget",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "877a972be620a23b0e9af455c8d012e5703b03e939a61d6d94524ff98cea0d51",
-  "size_bytes": 75708,
-  "source_fingerprint": "bc5b0baffd14502b288c8774eabeb62e57f02b4945db2d40b67a5dba390789fd",
-  "version": "0.4.1"
+  "sha256": "94e05fe8cb98c2abb162b839a58988a7f3e6baa3d5bba77c836a78c4757bed4f",
+  "size_bytes": 110405,
+  "source_fingerprint": "f88da78225922f50500b2a09ecf884e2849bc9b3fe6504bd0de04fe937687c98",
+  "version": "2.0.0"
 }
