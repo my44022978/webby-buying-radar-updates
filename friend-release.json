@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.3.0/webby-buying-radar-friend-v2.3.0.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.5.0/webby-buying-radar-friend-v2.5.0.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-20T05:57:23+00:00",
-  "release_notes": "feat(v2.3.0): Pro UI remaster, 0.01s hover prefetch & TTL cache, 80 bilingual brands, Daangn Busan/parcel filter",
+  "published_at": "2026-12-20T07:11:16+00:00",
+  "release_notes": "feat(v2.5.0): 7-marketplace global all-cover, zero-cost brand auto-learner, dynamic price scaling, rational deal judge & non-blocking fast HTTP",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "1f79790c70352b5da3033252bdf6d3e0d4af41020a1fd2f405ffb95419349e03",
-  "size_bytes": 139810,
-  "source_fingerprint": "ece2735c08b001e4cfdfe1d24001d0accf856ff33e2ce70fbae6d03a307197fe",
-  "version": "2.3.0"
+  "sha256": "e0d994b23197aef8c1bececa62dc48fefe3dd3aad5432660e7070556af0c9013",
+  "size_bytes": 171086,
+  "source_fingerprint": "3c53ecbc4250c537c3bf276984f028e7d1010639f1c695ec6d2cc5c3319d68ad",
+  "version": "2.5.0"
 }
