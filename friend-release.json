@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.0.3/webby-buying-radar-friend-v2.0.3.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.1.0/webby-buying-radar-friend-v2.1.0.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-18T09:06:53+00:00",
-  "release_notes": "tune: v2.0.3 require 1994+ Britpop Oasis signals on Oasis LP search",
+  "published_at": "2026-12-20T04:46:27+00:00",
+  "release_notes": "feat: v2.1.0 bilingual search engine, split Domestic vs Overseas hot rankings, and 3-track (Domestic/Import/Export+VeRO) arbitrage feed",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "75a916eca1bc085aee21332b3ef591068166710efa7956efe7c1b21552a252ee",
-  "size_bytes": 112552,
-  "source_fingerprint": "2f20616dce872fb0d203932d631abf9461db126f8187668122606d8f7b1ee4ca",
-  "version": "2.0.3"
+  "sha256": "e67d7d226f2196b61bfd9ce61062ecb57d2665517737df649e671f8a19b93308",
+  "size_bytes": 127884,
+  "source_fingerprint": "469f64a7a842f68f61c5561492888ddba1aab1f6e734ae3c82f432bbae5fb7e3",
+  "version": "2.1.0"
 }
