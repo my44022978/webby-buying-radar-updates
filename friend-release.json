@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v2.5.0/webby-buying-radar-friend-v2.5.0.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v3.0.1/webby-buying-radar-friend-v3.0.1.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-20T07:11:16+00:00",
-  "release_notes": "feat(v2.5.0): 7-marketplace global all-cover, zero-cost brand auto-learner, dynamic price scaling, rational deal judge & non-blocking fast HTTP",
+  "published_at": "2026-12-22T09:14:21+00:00",
+  "release_notes": "v3.0.1: 구제 통합검색과 링크 판정, 한·일·미영 시세 분리, 세금·환율 반영 매입가, 새 화면",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "e0d994b23197aef8c1bececa62dc48fefe3dd3aad5432660e7070556af0c9013",
-  "size_bytes": 171086,
-  "source_fingerprint": "3c53ecbc4250c537c3bf276984f028e7d1010639f1c695ec6d2cc5c3319d68ad",
-  "version": "2.5.0"
+  "sha256": "6da7c7d3a4a1aaf11f66537a60e0ae12acb5839a6089334d5ffc7fb5949e0ff6",
+  "size_bytes": 2266140,
+  "source_fingerprint": "92bc0e116094063585da5bb4d8c5948b495bbb2635c2aad2b4926884b8124dc0",
+  "version": "3.0.1"
 }
