@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v3.0.1/webby-buying-radar-friend-v3.0.1.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v3.0.2/webby-buying-radar-friend-v3.0.2.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-22T09:14:21+00:00",
-  "release_notes": "v3.0.1: 구제 통합검색과 링크 판정, 한·일·미영 시세 분리, 세금·환율 반영 매입가, 새 화면",
+  "published_at": "2026-12-22T10:25:06+00:00",
+  "release_notes": "v3.0.2: 판매글의 하자 문구를 제대로 구분하고, 이베이가 안 될 때 이유를 표시",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "6da7c7d3a4a1aaf11f66537a60e0ae12acb5839a6089334d5ffc7fb5949e0ff6",
-  "size_bytes": 2266140,
-  "source_fingerprint": "92bc0e116094063585da5bb4d8c5948b495bbb2635c2aad2b4926884b8124dc0",
-  "version": "3.0.1"
+  "sha256": "39829ac57078447dd113fa401eb03a715a36baabcb0e055b0ae158b6c492ab52",
+  "size_bytes": 2269412,
+  "source_fingerprint": "e3ee90e5591d2376bc23b08bee658ca86a588bf6f0c894d85b474d3bba11134e",
+  "version": "3.0.2"
 }
