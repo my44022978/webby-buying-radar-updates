@@ -1,13 +1,13 @@
 {
-  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v3.1.0/webby-buying-radar-friend-v3.1.0.zip",
+  "archive_url": "https://github.com/my44022978/webby-buying-radar-updates/releases/download/v3.1.1/webby-buying-radar-friend-v3.1.1.zip",
   "channel": "friend-release",
   "product": "webby-buying-radar",
-  "published_at": "2026-12-27T02:56:20+00:00",
-  "release_notes": "v3.1.0: 옷 종류마다 시세를 따로 내서 틀린 \"사도 돼요\"를 줄이고, 기록과 숨은 매물 찾기를 추가",
+  "published_at": "2026-12-27T09:41:07+00:00",
+  "release_notes": "v3.1.1: 가방·시계·안경 시세와 첫 화면 판정 고침",
   "repository": "my44022978/webby-buying-radar-updates",
   "schema_version": "webby.buying-radar-update-manifest.v1",
-  "sha256": "48f243b6802c261a60e157b2360e6ace663c80592370bb79f6f482f9ebde8252",
-  "size_bytes": 2440937,
-  "source_fingerprint": "60292f65aebce3bf9d46e85c0bf2f2c954c50023768436c5ff7d1962e670aaa0",
-  "version": "3.1.0"
+  "sha256": "9a8161851dcc3d531d07c3c43225f83ba7a69178d447bfa694a8271efd1d5ac5",
+  "size_bytes": 2445976,
+  "source_fingerprint": "6288288e4d38845d9fa47f14862705da3e60ce615187bf90a0c3430e04acc1b0",
+  "version": "3.1.1"
 }
